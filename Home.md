@@ -1,8 +1,8 @@
 ![](http://i.imgur.com/mT8pNdo.png)
 
-[1. ¿Qué es Universicar?](https://github.com/AsisGil/UNIVERSICAR2/wiki#qu%C3%A9-es-universicar)
-2. [¿Para qué es Universicar?](https://github.com/AsisGil/UNIVERSICAR2/wiki#qu%C3%A9-es-universicar)
-3. ¿Cómo hacemos esto posible?
+1. [¿Qué es Universicar?](https://github.com/AsisGil/UNIVERSICAR2/wiki#qu%C3%A9-es-universicar)</br>
+2. [¿Para qué es Universicar?](https://github.com/AsisGil/UNIVERSICAR2/wiki#para-qu%C3%A9-es-universicar)</br>
+3. [¿Cómo hacemos esto posible?](https://github.com/AsisGil/UNIVERSICAR2/wiki#c%C3%B3mo-hacemos-esto-posible)</br>
 
 # ¿Qué es Universicar?
 ***
