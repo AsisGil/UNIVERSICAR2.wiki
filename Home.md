@@ -1,4 +1,4 @@
-[img]http://i.imgur.com/mT8pNdo.png[/img]
+![](http://i.imgur.com/mT8pNdo.png)
 
 1. ¿Qué es Universicar?
 2. ¿Para qué es Universicar?
