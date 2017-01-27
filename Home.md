@@ -1,4 +1,4 @@
-![](C:\Users\Cristian\Desktop\UEM_CAR\logos y imagenes universicar\logo_wiki.png)
+[img]http://i.imgur.com/mT8pNdo.png[/img]
 
 1. ¿Qué es Universicar?
 2. ¿Para qué es Universicar?
