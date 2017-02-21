@@ -1,6 +1,6 @@
 # Registro de usuario
 
-![](http://imgur.com/a/CKAyt)
+![](http://i.imgur.com/9nZcRH9.png)
 
 Esta pantalla sirve para registrarte en la base de datos Firebase, y poder hacer login mas tarde en la aplicación. Consta de varios textbox y un botón que lanzaría un INSERT a la base de datos.
 </br>
