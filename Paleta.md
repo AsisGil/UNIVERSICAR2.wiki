@@ -3,3 +3,4 @@
 ![](http://i.imgur.com/cWEqX2y.png)
 
 Esta es la paleta utilizada para la aplicación.
+https://www.materialpalette.com/brown/light-blue
